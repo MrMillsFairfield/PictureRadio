@@ -97,7 +97,10 @@ body.big #sendBar{position:fixed;left:0;bottom:0;max-width:none;height:4px}
 .knob::before{content:"";position:absolute;z-index:1;left:50%;top:10px;width:3px;height:10px;margin-left:-1.5px;background:#2a1204;border-radius:2px;transform-origin:50% 10px;transform:rotate(-40deg)}
 .knob:last-child::before{transform:rotate(55deg)}
 @media (max-height:560px){.tuner .dial{max-width:440px}.knob{width:34px;height:34px}.knob::after{inset:6px}.knob::before{top:6px;height:8px;transform-origin:50% 8px}}
-@media (max-width:600px){.knob{display:none}}
+@media (max-width:600px){
+  .tuner{gap:6px}
+  .knob{width:38px;height:38px}.knob::after{inset:7px}.knob::before{top:8px;height:8px;transform-origin:50% 8px}
+}
 body.big .tuner{display:none}
 .code[hidden]{display:none}
 input.code{width:150px;font-size:14px}
